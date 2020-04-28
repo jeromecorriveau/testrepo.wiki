@@ -1,5 +1,5 @@
 # Table des matières
-* [Bienvenue](https://github.com/jeromecorriveau/testrepo/wiki/Bienvenue)
+* [Bienvenue](https://github.com/jeromecorriveau/testrepo/wiki)
   * Tour de l’application
     * iPhone/iPad
     * Web Admin
