@@ -1,1 +1,1 @@
-[<- Home](https://github.com/jeromecorriveau/testrepo/wiki)
+[Home](https://github.com/jeromecorriveau/testrepo/wiki)
